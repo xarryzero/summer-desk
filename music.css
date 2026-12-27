@@ -1,0 +1,50 @@
+/* 音乐鉴赏 */
+#panel.musicRoom{width:min(94vw,1030px)}
+.albumRoom{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:4%;align-items:stretch}
+.albumArt{position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:13px 2px 13px 2px;background:#cfe2de}
+.albumArt img{width:100%;height:100%;object-fit:cover;object-position:center 16%}
+.trackStamp{position:absolute;left:0;bottom:0;color:white;background:#183b51e3;border-radius:0 6px 0 0;padding:.18em .86em;font:500 14px/1.8 Cambria,Georgia,serif;letter-spacing:.12em}
+.albumTitle{line-height:1.16;margin:.72em 0 .25em;font:600 clamp(24px,2.2vw,32px)/1.25 var(--serif)}
+.albumCredit,.albumFoot,.trackRole,.albumNote,.albumTimes,.trackTime{font-size:.86em;color:#516d7d}
+.albumNote{color:#204660;margin:.75em 0 1.25em}
+.albumTimes,.albumBtns,.albumLevel,.albumOut{display:flex;align-items:center;gap:.85em}
+.albumTimes{font-variant-numeric:tabular-nums}
+.albumTimes input,.albumLevel input{flex:1;min-width:0;accent-color:#117d87;cursor:pointer;margin:0}
+.albumBtns{margin:1.06em 0;justify-content:center}
+.albumBtns button,.albumBack,.albumLevel button{background:#ebf3f1;border:1px solid #bad6d1;color:#215c69;padding:.4em .9em;border-radius:4px;white-space:nowrap}
+.albumBtns .albumPlay,.albumBtns button:hover,.albumBack:hover,.albumLevel button:hover{background:#116476;color:white;border-color:transparent}
+.albumLevel{justify-content:center;font-size:.83em}
+.albumLevel input{max-width:10.6em}
+.albumLevel button{border:none;background:none;padding:.2em .4em}
+.playlist{position:relative;overflow:auto;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#abd1cb transparent;height:min(55dvh,470px);min-height:260px}
+.trackRow{width:100%;display:grid;grid-template-columns:2.2em minmax(0,1fr) 5em 3.1em;align-items:center;min-height:3.16em;padding:.37em .8em;text-align:left;border-bottom:1px solid #244b5320}
+.trackNum{font:500 .9em Georgia,serif;color:#538490}
+.trackTime{text-align:right;font-variant-numeric:tabular-nums}
+.trackRole{font-size:.79em}
+.trackTitle{font-weight:500}
+.trackRow:hover,.trackRow:focus-visible{background:#dbece9;outline-offset:-2px}
+.trackRow.activeSong{background:#136a76;color:white;border-radius:6px 1px}
+.activeSong>*{color:white}
+.albumOut{margin-top:1.2em;padding-top:1em;border-top:1px solid #cddfdc;font-size:.92em}
+#panel details summary{cursor:pointer;color:#305669;font-size:.95em}
+@media (max-width:800px){
+.trackRow{grid-template-columns:1.8em 1fr 2.7em;padding:.38em .62em}.trackRole{display:none}
+.albumBtns{font-size:13px}.albumBtns button{padding:.4em .6em}
+}
+@media (max-width:665px) and (orientation:portrait){
+.albumRoom{display:block}.albumPlayer{display:grid;grid-template-columns:68px 1fr;column-gap:.92em;align-items:center}
+.albumArt{grid-row:1/3;aspect-ratio:1}.albumArt img{object-position:82% center}
+.trackStamp{display:none}.albumTitle{font-size:21px;margin:0}.albumNote{font-size:.8em;margin:.42em 0}
+.albumTimes,.albumBtns,.albumLevel,.albumNote{grid-column:1 / -1}
+.albumBtns{margin:.65em 0 .2em}.albumLevel{margin:.12em 0 .46em}.playlist{min-height:120px;height:32dvh}
+.albumFoot{font-size:11px}.albumOut{padding-top:.54em;margin-top:.7em}
+.trackRow{min-height:2.8em;font-size:14px}.albumBtns button{padding:.4em 1.4em}
+}
+@media (max-height:550px) and (orientation:landscape){
+#panel.musicRoom #content{padding-top:1.4%;padding-bottom:1.4%}.albumRoom{font-size:13px}
+.albumArt{display:none}.albumTitle{font-size:22px;margin:0 0 .1em}.albumNote{margin:.1em 0 .4em}
+.albumBtns{margin:.48em 0}.albumOut{font-size:12px;margin-top:.6em;padding-top:.4em}.playlist{min-height:120px;height:48dvh}
+.trackRow{min-height:2.75em}.albumLevel button{padding:0}
+}
+@media (max-aspect-ratio:10/11){#quick{top:1.8%;right:3%;font-size:12px}#quick button{padding:.24em .55em}}
+

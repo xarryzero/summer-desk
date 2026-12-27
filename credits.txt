@@ -1,0 +1,65 @@
+《班长和同桌都是病娇，我该选谁？》　配乐手册
+玩家复读版 v8.6　｜　纯器乐，另含天气和敲击音效
+
+打开游戏，点右上角「音乐鉴赏」。在故事中也能从「设置」进入，有配乐时会选中当前曲目。曲名旁是试听时长，听完会顺序播放。点击「暂停」可以停在喜欢的地方。按 M 切换试听静音。退出后恢复故事的音量和配乐。
+标题画面需要第一次点击或键盘操作才能出声。游戏设置里可以单独调节背景音乐、环境声和敲击声，也可以用总音量控制三者。
+
+曲目　　15 首，合计约 24 分 19 秒
+01　晚安说了两遍　　1′29″　　主题曲　·　钢琴
+　　他那边已经没有翻书声了。　　sound/line.mp3
+02　往左打满　　1′27″　　早读　·　原声吉他与钢琴
+　　辅助线怎么画，江天同学？　　sound/desk.mp3
+03　三八线拐了个弯　　1′24″　　欧艺茗　·　钢琴与长笛
+　　午睡的时候，借我搁一下胳膊。　　sound/seat.mp3
+04　二副，明天见　　1′35″　　杨晓曦　·　钢琴与弦乐
+　　下了船，也要记得接我。　　sound/ribbon.mp3
+05　翅膀短了一截　　1′25″　　童年　·　木琴与钢琴
+　　这样放出去，转一圈又能飞回来。　　sound/paper.mp3
+06　Slice of Life　　2′20″　　课间　·　Bryan Teoh
+　　水母帽究竟值不值三个月的金币？　　sound/slice.mp3
+07　Lovely Piano Song　　1′34″　　约会　·　Rafael Krux
+　　两根竹签，最后一块年糕。　　sound/lovely.mp3
+08　Isolation Waltz　　3′23″　　独处　·　Bryan Teoh
+　　走到路口，两个人都慢了下来。　　sound/waltz.mp3
+09　等你动筷子　　1′34″　　晴天餐厅　·　钢琴与吉他
+　　饭还热，往里面挪一挪。　　sound/home.mp3
+10　下次见　　1′28″　　告别　·　弦乐与钢琴
+　　有些话不敢隔着车窗说。　　sound/letters.mp3
+11　隔着一扇窗　　0′52″　　疑心　·　低音弦乐
+　　我看见你，听不见你。　　sound/glass.mp3
+12　倒回去一点　　1′14″　　回忆　·　八音盒与弦乐
+　　这一小段，能再听一遍吗？　　sound/reel.mp3
+13　门外有人　　1′16″　　夜晚　·　大提琴
+　　别说话。脚步声停了。　　sound/latch.mp3
+14　在那之前　　1′26″　　冲突　·　钢琴与弦乐
+　　雨还没落下来，树叶先翻了面。　　sound/storm.mp3
+15　岸上还有人　　1′43″　　尾声　·　钢琴与弦乐
+　　船长，我们回去一趟吧。　　sound/shore.mp3
+
+创作与来源
+
+01–05、09–15　为本作使用 Sound 生成的原创器乐。曲名与场景由本作编排。
+两种雨声和一组敲击来自 Sound。rain.mp3 用在街边，pane.mp3 用在窗里，knock.wav 是两短一长的暗号。片头、过场及插画均未嵌入其他作品的音乐。
+
+06、07、08　选用 FreePD 合集中标为 CC0 1.0 的三个录音。已对选段做电平调整、首尾处理或淡出并转成适合离线播放的 MP3。CC0 声明只对应这些录音，全文见 sound/CC0.txt。
+来源仓库　https://github.com/0lhi/FreePD
+取用版本　cf011c7016595833b550a88ff127f089188b25f8
+许可文本　https://github.com/0lhi/FreePD/blob/cf011c7016595833b550a88ff127f089188b25f8/LICENSE
+
+06　Slice of Life　／　Bryan Teoh
+源文件　Scoring/Slice of Life.mp3
+https://github.com/0lhi/FreePD/blob/cf011c7016595833b550a88ff127f089188b25f8/Scoring/Slice%20of%20Life.mp3
+
+07　Lovely Piano Song　／　Rafael Krux
+源文件　Romance/Lovely Piano Song.mp3
+https://github.com/0lhi/FreePD/blob/cf011c7016595833b550a88ff127f089188b25f8/Romance/Lovely%20Piano%20Song.mp3
+
+08　Isolation Waltz　／　Bryan Teoh
+源文件　Romance/Isolation Waltz.mp3
+https://github.com/0lhi/FreePD/blob/cf011c7016595833b550a88ff127f089188b25f8/Romance/Isolation%20Waltz.mp3
+
+游戏启动和播放只使用本站的游戏文件，以上网址仅供查阅。
+
+《雨港》海浪声　Sound 原创环境音，9.3 秒循环。长椅、初二的通话和校庆后的录音共用一段声音。
+
+《隔音玻璃》里隔壁的两声回敲，取自本作课桌暗号的前两声。墙那边的声音较闷，末尾那一声没有来。

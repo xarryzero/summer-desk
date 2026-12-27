@@ -1,0 +1,30 @@
+.routeSearch{width:100%;display:flex;align-items:center;gap:1.3em;padding:.72em 1.25em;background:#e3f1ec;color:#124e5b;border:1px solid #b8dad2;text-align:left;border-radius:3px 15px 3px 12px;margin:0 0 1.2em}
+.routeSearch strong{font:600 21px var(--serif)}.routeSearch span{font-size:14px}.routeSearch b{margin-left:auto;font-size:14px}.routeSearch:hover{background:#cde7e2}
+.pathsTabs,.pathSelect,.pathTrail,.possibleEnd{display:flex;gap:.64em;align-items:center;flex-wrap:wrap}
+.pathsTabs{margin-bottom:.88em}.pathsTabs button,.pathUndo{border:1px solid #b1cdcf;border-radius:1.2em;padding:.41em .95em;font-size:14px;color:#164f60;background:white}
+.pathsTabs button:first-child{margin-right:auto}
+.pathsTabs select,.pathSelect select{min-width:0;max-width:100%;border:1px solid #c1d1d0;border-radius:5px;background:#fff;font:inherit;color:#174254;padding:.37em .65em}
+.pathSelect{font-size:15px;margin-bottom:1em;color:#386476}
+.pathSelect select{flex:1}
+.pathTrail{gap:6px;font-size:14px;min-height:40px}
+.pathTrail span{margin-right:6px}
+.pathTrail .fixedStep{width:2em;height:2em;border-radius:50%;font-size:14px;color:#14535e;background:#d5e9e6;font-weight:600}
+.pathTrail .pathUndo{margin-left:auto}
+.pathMain{display:grid;gap:5.5%;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);margin-top:1.1em;padding-top:1.2em;border-top:1px solid #d6e3df}
+.pathMain h3{font:600 clamp(18px,1.7vw,23px)/1.45 var(--serif);margin:0 0 .5em}
+.pathQuote{font:500 clamp(18px,1.6vw,22px)/1.65 var(--serif);color:#354e56;margin:.75em 0 1.2em}
+.pathOption{display:grid;grid-template-columns:1.7em 1fr;gap:.38em .86em;text-align:left;width:100%;align-items:center;margin-bottom:.85em;border:1px solid #b8d3d3;border-radius:2px 14px 2px 12px;color:#123e51;background:white;padding:1em;line-height:1.6}
+.pathOption b,.possibleEnd b{font:italic 21px Georgia;color:#116977}.pathOption b{grid-row:span 2;text-align:center}.pathOption small{grid-column:2;font-size:13px;line-height:1.5;color:#326f78}
+.possibleEnd{width:100%;padding:.6em .5em;border-bottom:1px solid #d6e3df;text-align:left;line-height:1.5;flex-wrap:nowrap}
+.possibleEnd small{margin-left:auto;white-space:nowrap;color:#2b687a}.possibleEnd b{font-size:17px}
+.possibleEnd:hover,.pathOption:hover:not(:disabled),.pathsTabs button:hover,.pathTrail button:hover:not(:disabled){background:#e4f1ee;border-color:#82a9ac}
+.pathLast{justify-content:flex-start}.pathLast button{background:#f9ffff;border-color:#b5cdd2;font-size:14px}.pathLast button:first-child{background:#15596a;color:white}
+.pathSteps{list-style:none;padding:0;margin:1.1em 0}
+.pathSteps li{padding:.72em 1.1em;border-bottom:1px solid #d1e0dc;line-height:1.65}
+.pathSteps .entered{background:#e8f4ee}.pathSteps small{display:block;font-size:13px;color:#516c77}.pathSteps b{color:#08737b}
+@media(max-width:800px){.pathMain{display:block}.pathEnds{margin-top:1.5em}.routeSearch{padding:.75em .8em;gap:.3em}.routeSearch span{display:none}.routeSearch strong{font-size:18px}.routeSearch b{font-size:13px}.pathTrail{gap:4px}.pathTrail .fixedStep{width:1.86em;height:1.86em}.pathOption,.possibleEnd{font-size:15px}.pathOption{padding:.7em .62em}.pathsTabs,.pathLast{gap:.4em}.pathsTabs button,.pathLast button,.pathUndo{font-size:13px;padding:.47em .68em}.pathSelect{font-size:14px;display:block}.pathSelect select{width:100%;margin-top:.35em}.pathQuote{margin:.6em 0 .7em}.pathMain{padding-top:.8em}.pathsTabs select{font-size:14px}}
+
+.pathNotice{border-left:3px solid #2f8786;padding:.55em .85em;background:#e8f4ef;line-height:1.6;color:#215662;margin:-.3em 0 .65em;font-size:14px}
+.pathQuick{display:none}.pathEnds{scroll-margin-top:10px}.pathsTabs select:disabled{opacity:1;color:#39595e;background:#eff5f4}
+@media(max-width:800px){.pathQuick{display:block;border-radius:2px 12px 2px 9px;width:100%;text-align:center;margin:0 0 .5em;background:#175b6b;color:white;padding:.65em .8em;font-size:15px}.pathNotice{font-size:14px}.pathSelect{margin-bottom:.75em}.pathQuick:hover{background:#0d4857}}
+

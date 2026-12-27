@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN" data-game="rain86">
+<head>
+<meta name="game-version" content="8.6">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script id="rain-version-guard">
+(()=>{
+ const notify=()=>{
+  const b=document.getElementById('webLoading');
+  if(!b)return;
+  b.hidden=false;
+  b.querySelector('span').textContent='新版还没有加载完整。请联网重试，原存档会保留。';
+  const again=b.querySelector('button');
+  again.hidden=false;again.textContent='重新加载';again.onclick=async()=>{
+   if(again.disabled)return;
+   again.disabled=true;again.textContent='正在重新连接…';
+   // 旧版离线程序可能还在交接控制权。立即整页重载会让某些 WebKit 客户端提前丢失完整备份。
+   if(navigator.serviceWorker?.controller?.scriptURL.startsWith(new URL('./sw.js?release=summer-desk-gh-',location.href).href)){
+    const settle=async()=>{
+     const active=await navigator.serviceWorker.getRegistration();
+     if(!active)return;
+     const update=await active.update();
+     const pending=update.installing||update.waiting||update.active;
+     if(pending&&!['activated','redundant'].includes(pending.state)){
+      await new Promise(done=>pending.addEventListener('statechange',()=>{if(['activated','redundant'].includes(pending.state))done()}))
+     }
+    };
+    await Promise.race([settle().catch(()=>{}),new Promise(done=>setTimeout(done,2500))])
+   }
+   location.reload()
+  }
+ };
+ window.rainRetry=notify;
+ window.addEventListener('error',e=>{
+  if(!e.target?.hasAttribute?.('integrity'))return;
+  window.rainLoadFailed=true;notify()
+ },true);
+ document.addEventListener('DOMContentLoaded',()=>{if(window.rainLoadFailed)notify()})
+})();
+</script>
+<meta name="color-scheme" content="dark">
+<title>班长和同桌都是病娇，我该选谁？ · 视觉小说</title>
+<link rel="stylesheet" href="rain.css?r=9a11838ce2af" integrity="sha256-S1xOKmzwkKCnKlHGR3HNRQYjcw6ordsCQBqy9wDikBY="><link rel="stylesheet" href="music.css?r=9a11838ce2af" integrity="sha256-21VCwmbRR4cZ+UZ5fxooLv322jbUWhUlm37Y7IyLJCk="><link rel="stylesheet" href="papers.css?r=9a11838ce2af" integrity="sha256-yWB4BQJNHZvEno8ZYKAyBta0imcCXA3jQWnml8qQc/M="><link rel="stylesheet" href="paths.css?r=9a11838ce2af" integrity="sha256-KeAPt+i92Wmf7nfa6Rd4S1PGiKugPPu34w0dA++Lm9E="><link rel="preload" href="art/title.webp?r=9a11838ce2af" as="image">
+<link rel="stylesheet" href="reading.css?r=9a11838ce2af" integrity="sha256-v0fDvsj5W4mFmthBYSoimLsStAnJ3zR43yHFxSBvOrA="><link rel="stylesheet" href="endings.css?r=9a11838ce2af" integrity="sha256-yq8nuEh9Qbq2J2Nse2gz74ErL42t8FIeG8B2M2VPT7w=">
+<meta name="description" content="同桌和班长，你会相信谁？点击开始故事，亲手做出选择。六个主结局和四段分支尾声都能直接回看。校园恋爱与心理惊悚，建议成年人游玩。">
+<meta name="theme-color" content="#14384c"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer"><meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="班长和同桌">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/svg+xml" href="bird.svg"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="app.webmanifest"><link rel="stylesheet" href="touch.css?r=9a11838ce2af" integrity="sha256-g2IH0aTjulWi2St01jbv0gn+jjMmkvrv7isA5lY/SqY=">
+<meta property="og:title" content="班长和同桌都是病娇，我该选谁？">
+<meta property="og:description" content="校园恋爱与心理惊悚 · 六个主结局和四段分支尾声 · 建议成年人游玩">
+<meta property="og:image" content="https://xarryzero.github.io/summer-desk/art/title.webp">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol viewBox="0 0 80 56" id="bird"><path fill="currentColor" d="M2 8 34 21 52 2 49 29 68 15 78 18 67 19 57 37 36 49 17 53 29 39Z"/><path fill="none" stroke="var(--edge,#fff)" stroke-width="1.5" d="m2 8 42 26 8-32M34 21 44 34 29 39m15-5 5-5 8 8M36 49l8-15"/></symbol>
+<symbol id="r-prev" viewBox="0 0 24 24"><path d="M15.5 5 8 12l7.5 7"/></symbol>
+<symbol id="r-log" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"/></symbol>
+<symbol id="r-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="r-load" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+<symbol id="r-back" viewBox="0 0 24 24"><path d="M6 4v16m13-14-9 6 9 6V6Z"/></symbol>
+<symbol id="r-jump" viewBox="0 0 24 24"><path d="M18 4v16M5 6l9 6-9 6V6Z"/></symbol>
+<symbol id="r-auto" viewBox="0 0 24 24"><path d="M5 5h9a6 6 0 1 1 0 12H7m4 4-4-4 4-4M8 2 5 5l3 3"/></symbol>
+<symbol id="r-skip" viewBox="0 0 24 24"><path d="M3 5l9 7-9 7V5Zm10 0 9 7-9 7V5Z"/></symbol>
+<symbol id="r-next" viewBox="0 0 24 24"><path d="m8 5 7.5 7L8 19"/></symbol>
+<symbol id="r-pause" viewBox="0 0 24 24"><path d="M7 5v14m10-14v14"/></symbol>
+</defs></svg>
+<main id="box">
+<section id="cover">
+<div class="titleWrap">
+<div class="coverBrand"><svg><use href="#bird"/></svg><i></i> 校 园 恋 爱　／　心 理 惊 悚</div>
+<h1 aria-label="班长和同桌都是病娇，我该选谁？"><span>班长和同桌</span><span>都是<em>病娇</em>，</span><b>我该选谁<span class="qm">？</span></b></h1>
+<nav id="startmenu">
+<button data-do="new">开始故事</button>
+<button data-do="continue" id="resume">继续阅读</button>
+<button data-do="load">读取存档</button>
+<button data-do="gallery">全部插画<small>剧透</small></button>
+<button data-do="endingList">攻略与全文<small>剧透</small></button>
+<button data-do="setting">游戏设置</button>
+</nav></div>
+<div id="notice">含暴力、囚禁、性侵及自杀情节<br>建议成年人游玩　·　v8.6</div></section>
+<section id="novel" hidden>
+<div id="canvas" aria-hidden="true"></div>
+<div id="hud">
+<div id="chapter"></div>
+<div class="floatMenu"><button data-do="hide" title="隐藏界面 H">净图</button><button data-do="setting" title="游戏设置">设置</button><button data-do="home">标题</button></div>
+<div class="floatMenu tourTop"><button data-theater="hide">净图</button><button data-theater="exit">返回目录</button></div>
+<div id="prompt" hidden></div>
+<div id="talk">
+<div id="label"></div>
+<div id="modeFlag" hidden aria-live="polite" role="status"></div>
+<div id="speech"></div>
+<div id="extraLine" hidden></div>
+<div id="advance"></div>
+<div id="tourDock">
+<span id="tourWhere"></span>
+<button data-theater="backSection" id="tourPrevSec" title="回章首或上一章　Shift + Page Up" aria-keyshortcuts="Shift+PageUp">回章首</button>
+<button data-theater="nextSection" id="tourNextSec" title="下一章　Shift + Page Down" aria-keyshortcuts="Shift+PageDown">下一章</button>
+<button data-theater="prev" id="tourPrev" title="上一句　← / Page Up / 滚轮向上" aria-keyshortcuts="ArrowLeft PageUp">上句</button>
+<button data-theater="auto" id="tourAuto" class="roll" title="自动阅读　A" aria-keyshortcuts="A"><svg aria-hidden="true"><use href="#r-auto"/></svg><span>自动</span><kbd>A</kbd></button>
+<button data-theater="skip" id="tourSkip" class="dash" title="单击或按 K 切换快进，按住 Ctrl 临时快进。到本章末停" aria-keyshortcuts="K"><svg aria-hidden="true"><use href="#r-skip"/></svg><span>快进</span><kbd>K</kbd></button>
+<button data-theater="next" id="tourNext" class="go" title="向后读一句　空格 / 回车 / → / Page Down / 滚轮向下" aria-keyshortcuts="ArrowRight PageDown"><span>继续</span><svg aria-hidden="true"><use href="#r-next"/></svg></button>
+</div>
+<div id="dock" role="group" aria-label="阅读操作">
+<button data-do="prev" class="" title="回到上一句　← / 滚轮向上" aria-keyshortcuts="ArrowLeft"><svg aria-hidden="true"><use href="#r-prev"/></svg><span>上句</span></button>
+<button data-do="log" class="" title="回看对白，可点击回到任意一句　L" aria-keyshortcuts="L"><svg aria-hidden="true"><use href="#r-log"/></svg><span>回看</span></button>
+<button data-do="save" class="" title="保存进度　S" aria-keyshortcuts="S"><svg aria-hidden="true"><use href="#r-save"/></svg><span>存档</span></button>
+<button data-do="load" class="" title="读取进度　D" aria-keyshortcuts="D"><svg aria-hidden="true"><use href="#r-load"/></svg><span>读档</span></button>
+<button data-do="back" class="backJump" title="回到上一次选择　B" aria-keyshortcuts="B"><svg aria-hidden="true"><use href="#r-back"/></svg><span>重选</span></button>
+<button data-do="jump" id="jumpNext" class="jump" title="直接跳到下个选择或最后一句，可撤回　J" aria-keyshortcuts="J"><svg aria-hidden="true"><use href="#r-jump"/></svg><span>下个选择</span></button>
+<button data-do="auto" id="auto" class="roll" title="自动阅读　A" aria-keyshortcuts="A"><svg aria-hidden="true"><use href="#r-auto"/></svg><span>自动</span><kbd>A</kbd></button>
+<button data-do="skip" id="skip" class="dash" title="单击或按 K 切换快进，按住 Ctrl 临时快进。遇到选择会停" aria-keyshortcuts="K"><svg aria-hidden="true"><use href="#r-skip"/></svg><span>快进</span><kbd>K</kbd></button>
+<button data-do="forward" id="forward" class="go" title="推进　空格 / 回车 / → / Page Down / 滚轮向下" aria-keyshortcuts="ArrowRight PageDown"><span>继续</span><svg aria-hidden="true"><use href="#r-next"/></svg></button>
+</div>
+</div>
+</div></section>
+<section id="end" hidden>
+<div><div class="pre" id="eno"></div><div id="etype"></div><h2 id="ename"></h2><p id="equote"></p>
+<button data-do="endPaper" id="lastLeaf">翻开夹页</button>
+<nav><button data-do="back">回到选择</button><button data-do="log">回看</button><button data-do="endingList">攻略与全文</button><button data-do="home">返回标题</button></nav></div>
+</section>
+<div id="quick"><button data-do="music" title="自由试听全部配乐">音乐鉴赏</button><button data-do="audio" title="切换声音 M" id="audio">声音</button><button data-do="full" title="全屏 F">全屏</button></div>
+</main>
+<dialog id="panel" aria-labelledby="pTitle"><header><svg><use href="#bird"/></svg><h2 id="pTitle"></h2><button data-do="close" aria-label="关闭">×</button></header><div id="content"></div></dialog>
+<dialog id="zoom"><img id="zoomPic" alt="插画大图"><button id="picPrev" aria-label="上一张">‹</button><button id="picNext" aria-label="下一张">›</button><div id="picLabel"></div><button data-do="zoomClose" aria-label="关闭大图">×</button></dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="file" accept=".json" hidden>
+<div id="webLoading" role="status" hidden><span>正在打开故事…</span><button hidden type="button">重新加载</button></div>
+<noscript>请用支持 JavaScript 的 Safari、Chrome 或 Edge 打开游戏。</noscript>
+<script src="launch.js?r=9a11838ce2af" integrity="sha256-Cc4P5FVRzpwZCaIKaF737hMqeiSKQ0ecFTbBSsiiN+w="></script><script src="engine.js?r=9a11838ce2af" integrity="sha256-fhE6RZbyKfXxBd4mn/hlspl15F1KMLdJlcUli+0RE3s="></script><script src="story.js?r=9a11838ce2af" integrity="sha256-+cGXiAIAqO/LpafN8f9Akcyt71Am+n9l3L1v+Xdu8BU="></script><script src="routes.js?r=9a11838ce2af" integrity="sha256-Y6QUGmdkD5YC88NS/hm3gj1M4Pv2Nmebl50/NuA/BNg="></script><script src="destinations.js?r=9a11838ce2af" integrity="sha256-Tnxm/Ql8dmXx+0EgVD6goOu67sCsJSOFcgCN4x3E+No="></script><script src="library.js?r=9a11838ce2af" integrity="sha256-S6uyAZoq8yZkogeOu+HMQjecXBufYRQp0uCtUmvcXhg="></script><script src="editions.js?r=9a11838ce2af" integrity="sha256-/8jja6JV1QsVtocPLDu9vIA7KIGwwZiRzP+qK9u5F3E="></script><script src="score.js?r=9a11838ce2af" integrity="sha256-Mg7H/0wLSYSDxNzwx6siLWMofH8W0WGuzkHbfseDaUs="></script><script src="music.js?r=9a11838ce2af" integrity="sha256-WjIcu8AoegkZ11jnvReh1UlkP8/dq6sdI+eER3cJ76s="></script><script src="papers.js?r=9a11838ce2af" integrity="sha256-WPb0Ddt+LkxELBEMINh2y4vn7r+b6sGO9xX8VmAUQws="></script><script src="paths.js?r=9a11838ce2af" integrity="sha256-jRgIYq2eoPPby1BzHDxGLDYw4i3Gu1AWV8MEcrE10eU="></script><script src="reading.js?r=9a11838ce2af" integrity="sha256-xIyV4tKby7y02bxGpGsOJ9bb8vPFhKFLSBaSQT2zdws="></script><script src="rain.js?r=9a11838ce2af" integrity="sha256-QFUGZxX9HZLxb0oJ8Atn1HuTMlSpjyYyEXJTFKf0Eqs="></script>
+<script src="share.js?r=9a11838ce2af" integrity="sha256-m943gmh1eXnMh2jnHpLluoidCTCX/li1DRPGNreIuk0="></script></body></html>
