@@ -1,4 +1,4 @@
-window.rainOfflineEnabled="summer-desk-gh-86-9a11838ce2af1951";
+window.rainOfflineEnabled="summer-desk-gh-86-fee88050f40172ba";
 'use strict';
 /* 分享的网址只带游戏入口或固定路线编号。存档留在浏览器。 */
 function enableBrowserTools(){

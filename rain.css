@@ -3,7 +3,7 @@
 body{margin:0;overflow:hidden;-webkit-tap-highlight-color:transparent;user-select:none;overscroll-behavior:none}
 [hidden]{display:none!important} button{border:none;background:none;cursor:pointer;color:inherit;font:inherit;padding:0;transition:color .16s, background .16s, transform .16s;touch-action:manipulation}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid #eb9a50;outline-offset:2px}h1,h2,p{margin:0}svg{width:42px;height:32px}
 #box,#cover,#novel,#canvas,.layer,#hud,#end{position:absolute;inset:0;overflow:hidden}
-#box{height:100dvh;width:100%;isolation:isolate}#cover{color:var(--ink);background:linear-gradient(90deg,#f9f8f3fa,#f5faf8d4 19%,#f4ffff39 38%,transparent 52%),url('art/title.webp?r=9a11838ce2af') center/cover}
+#box{height:100dvh;width:100%;isolation:isolate}#cover{color:var(--ink);background:linear-gradient(90deg,#f9f8f3fa,#f5faf8d4 19%,#f4ffff39 38%,transparent 52%),url('art/title.webp?r=fee88050f401') center/cover}
 .titleWrap{position:absolute;left:7.2%;top:12.5%;font-size:min(2.4vw,4.25dvh)}
 .coverBrand,.roman,.pre,.role{display:flex;align-items:center;gap:.7em;letter-spacing:.19em;font:500 max(11px,.38em) var(--sans);color:#386d7b}
 .coverBrand i{width:3.4em;height:1px;background:currentColor;opacity:.55}
@@ -115,7 +115,7 @@ header{padding:10px 4%}
 .grid{gap:8px}
 }
 @media(max-aspect-ratio:10/11){
-#cover{background:linear-gradient(0deg,#f5f8f7 0%,#f8fcfc 33%,#f3fafa00 55%),url('art/title.webp?r=9a11838ce2af') 87% 0/auto 59% no-repeat,#fafafa}
+#cover{background:linear-gradient(0deg,#f5f8f7 0%,#f8fcfc 33%,#f3fafa00 55%),url('art/title.webp?r=fee88050f401') 87% 0/auto 59% no-repeat,#fafafa}
 .titleWrap{left:7%;right:7%;top:49%;font-size:min(6.4vw,3.5dvh)}
 .coverBrand{display:none}
 h1{font-size:2em}
@@ -164,7 +164,7 @@ h1{font-size:2em}
 .replay:hover{text-decoration:underline}
 #prompt{justify-content:flex-end;padding-bottom:3.5dvh}
 @media(max-aspect-ratio:10/11){
- #cover{background:linear-gradient(0deg,#f5f8f7 0%,#f9fcfc 48%,#f7fafbd4 50%,#f3fafa00 61%),url('art/title.webp?r=9a11838ce2af') 75% 0/auto min(57%,111vw) no-repeat,#fafafa}
+ #cover{background:linear-gradient(0deg,#f5f8f7 0%,#f9fcfc 48%,#f7fafbd4 50%,#f3fafa00 61%),url('art/title.webp?r=fee88050f401') 75% 0/auto min(57%,111vw) no-repeat,#fafafa}
  #prompt{bottom:40%;padding-bottom:0}
  #prompt button{font-size:min(4.15vw,2dvh);padding:.65em 1.25em}
  #hud:has(#prompt:not([hidden])) #speech{max-height:17dvh}
